@@ -17,7 +17,7 @@ In addition to the publications below, several papers are under review. These pa
 
 Research videos are available on the [XMU-DMU Lab channel](https://www.youtube.com/@XMU-DMU-Lab).
 
-\[29\] <u>Liang Dayang</u>, He Liyuan, Feng Xuan, Li Shuxin, An Bo, __Liu Yunlong__. PlanPO: Group Planning-Aware Policy Optimization for Multi-Turn Agentic LLMs. Accepted at the AAAI Conference on Artificial Intelligence (AAAI 2027). **CCF A-ranked conference**.
+\[29\] <u>Liang Dayang</u>, He Liyuan, Feng Xuan, Li Shuxin, An Bo, __Liu Yunlong\*__. PlanPO: Group Planning-Aware Policy Optimization for Multi-Turn Agentic LLMs. Accepted at the AAAI Conference on Artificial Intelligence (AAAI 2027). **CCF A-ranked conference**.
 
 \[28\] <u>Liang Dayang</u>, <u>Lai Jinyang</u>, <u>Liu Ruihan</u>, __Liu Yunlong\*__. [Learning intrinsic dynamic-constraints representations for visual reinforcement learning](https://doi.org/10.1016/j.neunet.2026.109974). *Neural Networks*, vol. 207, article 109974, March 2027. (CCF B-ranked journal, CAS Top Journal, CAS Q2).
 

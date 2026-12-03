@@ -6,7 +6,7 @@ author_profile: true
 
 ---
 
-刘云龙，厦门大学航空航天学院自动化系副教授、博士生导师，曾在加州大学洛杉矶分校（UCLA）计算机系访问，入选福建省高层次人才。研究方向包括人工智能、（深度）强化学习与智能决策，关注机器学习在具身智能、医疗健康等领域的应用。相关成果以第一作者或通讯作者发表于 CCF 推荐的 A、B 类会议及相关领域重要期刊，包括 ICML、IJCAI、AAMAS，以及《IEEE Robotics and Automation Letters》《Neural Networks》《International Journal of Approximate Reasoning》《Information Sciences》《Knowledge-Based Systems》等。
+刘云龙，厦门大学航空航天学院自动化系副教授、博士生导师，曾在加州大学洛杉矶分校（UCLA）计算机系访问，入选福建省高层次人才。主要研究方向包括人工智能、深度强化学习与智能决策，重点关注机器学习在具身智能、自主无人系统及医疗健康等领域的应用。相关研究成果以第一作者或通讯作者发表于或被录用于 CCF 推荐的 A、B 类国际学术会议及相关领域重要学术期刊，包括 ICML、AAAI、IJCAI、AAMAS，以及《IEEE Transactions on Intelligent Transportation Systems》《IEEE Robotics and Automation Letters》《Neural Networks》《International Journal of Approximate Reasoning》《Information Sciences》《Knowledge-Based Systems》等。
 
 学术服务方面，曾任 IJCAI Program Committee Board 成员（2022–2024），并担任 AAAI、IJCAI、UAI、AAMAS 和 ICDM 等会议程序委员会委员。承担人工智能与机器人领域的会议和期刊审稿工作，包括 NeurIPS、ICML、ICLR、ICRA、IROS 等会议，以及《IEEE Transactions on Cybernetics》《IEEE Transactions on Neural Networks and Learning Systems》《ACM Transactions on Intelligent Systems and Technology》《Neural Networks》《IEEE Transactions on Systems, Man, and Cybernetics: Systems》《Information Sciences》《Applied Intelligence》《IEEE Robotics and Automation Letters》《控制与决策》等期刊；曾获 ICML、UAI 等会议 Top Reviewer。
 
